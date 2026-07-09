@@ -1,0 +1,31 @@
+-- Users
+INSERT INTO users (username, password) VALUES
+('admin', 'admin123'),
+('john_doe', 'pass123'),
+('jane_smith', 'pass456'),
+('mike_tech', 'tech789'),
+('sarah_manager', 'mgr321');
+
+-- Customers
+INSERT INTO customers (name, phone, email, address) VALUES
+('Alice Johnson', '9876543210', 'alice@email.com', '12 Main St, Chennai'),
+('Bob Williams', '9123456780', 'bob@email.com', '45 Park Ave, Bangalore'),
+('Carol Davis', '9988776655', 'carol@email.com', '78 Lake Rd, Mumbai'),
+('David Brown', '9765432109', 'david@email.com', '23 Hill St, Hyderabad'),
+('Eva Martinez', '9654321098', 'eva@email.com', '56 Rose Lane, Pune');
+
+-- Vehicles
+INSERT INTO vehicles (customer_id, make, model, year, plate_number) VALUES
+(1, 'Toyota', 'Camry', 2020, 'TN01AB1234'),
+(2, 'Honda', 'Civic', 2019, 'KA05CD5678'),
+(3, 'Hyundai', 'Creta', 2021, 'MH12EF9012'),
+(4, 'Maruti', 'Swift', 2018, 'TS07GH3456'),
+(5, 'Ford', 'EcoSport', 2022, 'MH14IJ7890');
+
+-- Services
+INSERT INTO services (vehicle_id, service_type, description, cost, service_date, status) VALUES
+(1, 'Oil Change', 'Full synthetic oil change with filter replacement', 1500.00, '2024-12-01', 'Completed'),
+(2, 'Brake Service', 'Front and rear brake pad replacement', 3200.00, '2024-12-10', 'Completed'),
+(3, 'AC Repair', 'AC compressor cleaning and gas refill', 2800.00, '2025-01-05', 'In Progress'),
+(4, 'Tyre Rotation', 'Rotation and balancing of all four tyres', 800.00, '2025-01-15', 'Pending'),
+(5, 'Full Service', 'Complete engine check, fluid top-up, and inspection', 5000.00, '2025-02-01', 'Pending');
